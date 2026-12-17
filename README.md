@@ -4,6 +4,14 @@ Sistem **House Price Prediction** end-to-end berbasis **MLOps** yang mencakup pi
 
 ---
 
+## Video Demo
+
+Tonton demonstrasi end-to-end proyek melalui tautan berikut:
+
+- **[Tonton Video Demo di Google Drive](https://drive.google.com/file/d/1zr_ITAOdpheT7mOGAG1GVgUoePseN0ql/view?usp=sharing)**
+
+---
+
 ## Ringkasan Proyek & Arsitektur MLOps
 
 Proyek ini memprediksi harga jual rumah (`SalePrice` dalam USD) berdasarkan **10 fitur utama** dari dataset *Ames Housing* (`house-prices-advanced-regression-techniques`):
