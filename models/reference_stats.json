@@ -1,0 +1,143 @@
+{
+  "numeric": {
+    "OverallQual": {
+      "mean": 6.1215753424657535,
+      "std": 1.367033679153499,
+      "min": 1.0,
+      "max": 10.0,
+      "median": 6.0
+    },
+    "GrLivArea": {
+      "mean": 1527.4015410958905,
+      "std": 524.2081378733961,
+      "min": 334.0,
+      "max": 5642.0,
+      "median": 1473.0
+    },
+    "GarageCars": {
+      "mean": 1.7816780821917808,
+      "std": 0.7398444341751066,
+      "min": 0.0,
+      "max": 4.0,
+      "median": 2.0
+    },
+    "TotalBsmtSF": {
+      "mean": 1061.771404109589,
+      "std": 440.48764420352774,
+      "min": 0.0,
+      "max": 6110.0,
+      "median": 997.5
+    },
+    "FullBath": {
+      "mean": 1.577054794520548,
+      "std": 0.5466782227136373,
+      "min": 0.0,
+      "max": 3.0,
+      "median": 2.0
+    },
+    "YearBuilt": {
+      "mean": 1970.9657534246576,
+      "std": 30.66236021609218,
+      "min": 1872.0,
+      "max": 2010.0,
+      "median": 1972.0
+    },
+    "LotArea": {
+      "mean": 10689.642123287671,
+      "std": 10754.759318330278,
+      "min": 1300.0,
+      "max": 215245.0,
+      "median": 9600.0
+    }
+  },
+  "categorical": {
+    "Neighborhood": {
+      "known_categories": [
+        "Blmngtn",
+        "Blueste",
+        "BrDale",
+        "BrkSide",
+        "ClearCr",
+        "CollgCr",
+        "Crawfor",
+        "Edwards",
+        "Gilbert",
+        "IDOTRR",
+        "MeadowV",
+        "Mitchel",
+        "NAmes",
+        "NPkVill",
+        "NWAmes",
+        "NoRidge",
+        "NridgHt",
+        "OldTown",
+        "SWISU",
+        "Sawyer",
+        "SawyerW",
+        "Somerst",
+        "StoneBr",
+        "Timber",
+        "Veenker"
+      ],
+      "top_category": "NAmes",
+      "frequencies": {
+        "NAmes": 0.155,
+        "CollgCr": 0.0985,
+        "OldTown": 0.0779,
+        "Edwards": 0.0745,
+        "Somerst": 0.0591,
+        "NWAmes": 0.0565,
+        "Gilbert": 0.0557,
+        "NridgHt": 0.0522,
+        "Sawyer": 0.0497,
+        "BrkSide": 0.0385,
+        "Crawfor": 0.0377,
+        "SawyerW": 0.0377,
+        "Mitchel": 0.0342,
+        "NoRidge": 0.0283,
+        "Timber": 0.024,
+        "IDOTRR": 0.0223,
+        "SWISU": 0.018,
+        "StoneBr": 0.0171,
+        "ClearCr": 0.0163,
+        "Blmngtn": 0.0128,
+        "BrDale": 0.0111,
+        "MeadowV": 0.0086,
+        "Veenker": 0.0077,
+        "NPkVill": 0.006,
+        "Blueste": 0.0009
+      }
+    },
+    "KitchenQual": {
+      "known_categories": [
+        "Ex",
+        "Fa",
+        "Gd",
+        "TA"
+      ],
+      "top_category": "TA",
+      "frequencies": {
+        "TA": 0.5043,
+        "Gd": 0.4024,
+        "Ex": 0.0659,
+        "Fa": 0.0274
+      }
+    },
+    "ExterQual": {
+      "known_categories": [
+        "Ex",
+        "Fa",
+        "Gd",
+        "TA"
+      ],
+      "top_category": "TA",
+      "frequencies": {
+        "TA": 0.6224,
+        "Gd": 0.3322,
+        "Ex": 0.036,
+        "Fa": 0.0094
+      }
+    }
+  },
+  "sample_size": 1168
+}

@@ -1,0 +1,39 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs & MLflow local experiment store
+logs/
+mlruns/
+mlartifacts/
+
+# Raw local dataset (downloaded automatically via kagglehub during retraining)
+data/*.csv
+
+# Secrets & environment variables
+.env
+.env.*
+kaggle.json
+
+# OS, IDE & temporary planning files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.ipynb_checkpoints/
+implementation_plan.md
+
+# Note: Trained model artifacts under models/ (model.joblib, model_meta.json,
+# reference_stats.json) are intentionally tracked so the repository runs
+# immediately after `git clone` and `docker compose up --build -d`.

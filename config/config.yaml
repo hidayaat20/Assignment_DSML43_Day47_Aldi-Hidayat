@@ -1,0 +1,63 @@
+project:
+  name: "house_price_prediction"
+  version: "1.0.0"
+
+data:
+  kaggle_competition: "house-prices-advanced-regression-techniques"
+  train_filename: "train.csv"
+  local_fallback_path: "data/train.csv"
+  target_column: "SalePrice"
+  test_size: 0.2
+  random_state: 42
+
+features:
+  numeric:
+    - "OverallQual"
+    - "GrLivArea"
+    - "GarageCars"
+    - "TotalBsmtSF"
+    - "FullBath"
+    - "YearBuilt"
+    - "LotArea"
+  categorical:
+    - "Neighborhood"
+    - "KitchenQual"
+    - "ExterQual"
+
+training:
+  primary_metric: "rmse"
+  use_log_target: true
+  models:
+    ridge:
+      alpha: 10.0
+    random_forest:
+      n_estimators: 200
+      max_depth: 15
+      min_samples_split: 5
+      min_samples_leaf: 2
+      random_state: 42
+      n_jobs: -1
+    gradient_boosting:
+      n_estimators: 200
+      learning_rate: 0.05
+      max_depth: 4
+      subsample: 0.8
+      random_state: 42
+
+mlflow:
+  tracking_uri: "file:./mlruns"
+  experiment_name: "house-price-prediction"
+  registered_model_name: "house_price_regressor"
+
+artifacts:
+  model_dir: "models"
+  model_path: "models/model.joblib"
+  metadata_path: "models/model_meta.json"
+  reference_stats_path: "models/reference_stats.json"
+
+logging:
+  level: "INFO"
+  log_file: "logs/app.log"
+
+monitoring:
+  drift_z_score_threshold: 3.0

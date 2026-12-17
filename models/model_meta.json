@@ -1,0 +1,39 @@
+{
+  "best_model_name": "gradient_boosting",
+  "mlflow_run_id": "e375437a455842459a96bdf2434b203f",
+  "experiment_name": "house-price-prediction",
+  "metrics": {
+    "rmse": 25362.059,
+    "mae": 16536.514,
+    "r2": 0.9161,
+    "rmsle": 0.1493
+  },
+  "selected_features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "YearBuilt",
+    "LotArea",
+    "Neighborhood",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "numeric_features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "YearBuilt",
+    "LotArea"
+  ],
+  "categorical_features": [
+    "Neighborhood",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "model_path": "models/model.joblib",
+  "trained_at_utc": "2026-12-14T10:42:21.165852+00:00"
+}
