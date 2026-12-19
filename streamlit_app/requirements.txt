@@ -1,0 +1,14 @@
+# Lightweight dependencies for Streamlit Community Cloud deployment
+# Core ML and PyArrow versions are pinned for compatibility with models/model.joblib.
+streamlit>=1.39.0,<2.0.0
+plotly>=5.24.0,<6.0.0
+Pillow>=10.0.0,<12.0.0
+pyarrow==17.0.0
+
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.14.0
+scikit-learn==1.5.1
+joblib==1.4.2
+PyYAML==6.0.2
+pydantic==2.9.2

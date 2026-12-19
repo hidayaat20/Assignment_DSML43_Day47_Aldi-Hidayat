@@ -1,0 +1,1097 @@
+{
+  "data_source": "custom_csv:train.csv",
+  "source_model": "models/model.joblib",
+  "grouped_tree_importance": [
+    {
+      "feature": "OverallQual",
+      "feature_type": "numeric",
+      "importance": 0.493931,
+      "importance_pct": 49.39
+    },
+    {
+      "feature": "GrLivArea",
+      "feature_type": "numeric",
+      "importance": 0.188207,
+      "importance_pct": 18.82
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "feature_type": "numeric",
+      "importance": 0.086626,
+      "importance_pct": 8.66
+    },
+    {
+      "feature": "GarageCars",
+      "feature_type": "numeric",
+      "importance": 0.070026,
+      "importance_pct": 7.0
+    },
+    {
+      "feature": "YearBuilt",
+      "feature_type": "numeric",
+      "importance": 0.060893,
+      "importance_pct": 6.09
+    },
+    {
+      "feature": "LotArea",
+      "feature_type": "numeric",
+      "importance": 0.043201,
+      "importance_pct": 4.32
+    },
+    {
+      "feature": "Neighborhood",
+      "feature_type": "categorical",
+      "importance": 0.026533,
+      "importance_pct": 2.65
+    },
+    {
+      "feature": "KitchenQual",
+      "feature_type": "categorical",
+      "importance": 0.020883,
+      "importance_pct": 2.09
+    },
+    {
+      "feature": "ExterQual",
+      "feature_type": "categorical",
+      "importance": 0.00602,
+      "importance_pct": 0.6
+    },
+    {
+      "feature": "FullBath",
+      "feature_type": "numeric",
+      "importance": 0.00368,
+      "importance_pct": 0.37
+    }
+  ],
+  "top_encoded_tree_importance": [
+    {
+      "encoded_feature": "OverallQual",
+      "original_feature": "OverallQual",
+      "importance": 0.493931,
+      "importance_pct": 49.39
+    },
+    {
+      "encoded_feature": "GrLivArea",
+      "original_feature": "GrLivArea",
+      "importance": 0.188207,
+      "importance_pct": 18.82
+    },
+    {
+      "encoded_feature": "TotalBsmtSF",
+      "original_feature": "TotalBsmtSF",
+      "importance": 0.086626,
+      "importance_pct": 8.66
+    },
+    {
+      "encoded_feature": "GarageCars",
+      "original_feature": "GarageCars",
+      "importance": 0.070026,
+      "importance_pct": 7.0
+    },
+    {
+      "encoded_feature": "YearBuilt",
+      "original_feature": "YearBuilt",
+      "importance": 0.060893,
+      "importance_pct": 6.09
+    },
+    {
+      "encoded_feature": "LotArea",
+      "original_feature": "LotArea",
+      "importance": 0.043201,
+      "importance_pct": 4.32
+    },
+    {
+      "encoded_feature": "KitchenQual_TA",
+      "original_feature": "KitchenQual",
+      "importance": 0.007201,
+      "importance_pct": 0.72
+    },
+    {
+      "encoded_feature": "KitchenQual_Ex",
+      "original_feature": "KitchenQual",
+      "importance": 0.006418,
+      "importance_pct": 0.64
+    },
+    {
+      "encoded_feature": "Neighborhood_OldTown",
+      "original_feature": "Neighborhood",
+      "importance": 0.006022,
+      "importance_pct": 0.6
+    },
+    {
+      "encoded_feature": "KitchenQual_Gd",
+      "original_feature": "KitchenQual",
+      "importance": 0.005576,
+      "importance_pct": 0.56
+    },
+    {
+      "encoded_feature": "Neighborhood_Crawfor",
+      "original_feature": "Neighborhood",
+      "importance": 0.004222,
+      "importance_pct": 0.42
+    },
+    {
+      "encoded_feature": "ExterQual_TA",
+      "original_feature": "ExterQual",
+      "importance": 0.004199,
+      "importance_pct": 0.42
+    },
+    {
+      "encoded_feature": "Neighborhood_Edwards",
+      "original_feature": "Neighborhood",
+      "importance": 0.004111,
+      "importance_pct": 0.41
+    },
+    {
+      "encoded_feature": "FullBath",
+      "original_feature": "FullBath",
+      "importance": 0.00368,
+      "importance_pct": 0.37
+    },
+    {
+      "encoded_feature": "Neighborhood_IDOTRR",
+      "original_feature": "Neighborhood",
+      "importance": 0.002896,
+      "importance_pct": 0.29
+    },
+    {
+      "encoded_feature": "KitchenQual_Fa",
+      "original_feature": "KitchenQual",
+      "importance": 0.001688,
+      "importance_pct": 0.17
+    },
+    {
+      "encoded_feature": "Neighborhood_ClearCr",
+      "original_feature": "Neighborhood",
+      "importance": 0.001529,
+      "importance_pct": 0.15
+    },
+    {
+      "encoded_feature": "Neighborhood_NAmes",
+      "original_feature": "Neighborhood",
+      "importance": 0.001194,
+      "importance_pct": 0.12
+    },
+    {
+      "encoded_feature": "ExterQual_Fa",
+      "original_feature": "ExterQual",
+      "importance": 0.001116,
+      "importance_pct": 0.11
+    },
+    {
+      "encoded_feature": "Neighborhood_BrkSide",
+      "original_feature": "Neighborhood",
+      "importance": 0.000942,
+      "importance_pct": 0.09
+    }
+  ],
+  "permutation_importance_val": [
+    {
+      "feature": "OverallQual",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 34059.44,
+      "rmse_increase_std_usd": 2355.56
+    },
+    {
+      "feature": "GrLivArea",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 25242.62,
+      "rmse_increase_std_usd": 1489.23
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 13266.3,
+      "rmse_increase_std_usd": 1086.62
+    },
+    {
+      "feature": "KitchenQual",
+      "feature_type": "categorical",
+      "rmse_increase_mean_usd": 6731.03,
+      "rmse_increase_std_usd": 938.8
+    },
+    {
+      "feature": "YearBuilt",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 6700.74,
+      "rmse_increase_std_usd": 562.38
+    },
+    {
+      "feature": "GarageCars",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 6665.25,
+      "rmse_increase_std_usd": 476.55
+    },
+    {
+      "feature": "LotArea",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 4719.32,
+      "rmse_increase_std_usd": 561.15
+    },
+    {
+      "feature": "Neighborhood",
+      "feature_type": "categorical",
+      "rmse_increase_mean_usd": 3538.46,
+      "rmse_increase_std_usd": 798.84
+    },
+    {
+      "feature": "FullBath",
+      "feature_type": "numeric",
+      "rmse_increase_mean_usd": 992.68,
+      "rmse_increase_std_usd": 103.95
+    },
+    {
+      "feature": "ExterQual",
+      "feature_type": "categorical",
+      "rmse_increase_mean_usd": 217.97,
+      "rmse_increase_std_usd": 90.05
+    }
+  ],
+  "ridge_top_coefficients": [
+    {
+      "encoded_feature": "Neighborhood_BrDale",
+      "original_feature": "Neighborhood",
+      "coef_log_price": -0.14494,
+      "approx_pct_impact": -13.49
+    },
+    {
+      "encoded_feature": "Neighborhood_Crawfor",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.13741,
+      "approx_pct_impact": 14.73
+    },
+    {
+      "encoded_feature": "OverallQual",
+      "original_feature": "OverallQual",
+      "coef_log_price": 0.11178,
+      "approx_pct_impact": 11.83
+    },
+    {
+      "encoded_feature": "GrLivArea",
+      "original_feature": "GrLivArea",
+      "coef_log_price": 0.10996,
+      "approx_pct_impact": 11.62
+    },
+    {
+      "encoded_feature": "Neighborhood_ClearCr",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.09385,
+      "approx_pct_impact": 9.84
+    },
+    {
+      "encoded_feature": "Neighborhood_MeadowV",
+      "original_feature": "Neighborhood",
+      "coef_log_price": -0.08496,
+      "approx_pct_impact": -8.15
+    },
+    {
+      "encoded_feature": "KitchenQual_Ex",
+      "original_feature": "KitchenQual",
+      "coef_log_price": 0.08464,
+      "approx_pct_impact": 8.83
+    },
+    {
+      "encoded_feature": "Neighborhood_Veenker",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.08273,
+      "approx_pct_impact": 8.62
+    },
+    {
+      "encoded_feature": "Neighborhood_Edwards",
+      "original_feature": "Neighborhood",
+      "coef_log_price": -0.07799,
+      "approx_pct_impact": -7.5
+    },
+    {
+      "encoded_feature": "Neighborhood_StoneBr",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.07732,
+      "approx_pct_impact": 8.04
+    },
+    {
+      "encoded_feature": "Neighborhood_IDOTRR",
+      "original_feature": "Neighborhood",
+      "coef_log_price": -0.07534,
+      "approx_pct_impact": -7.26
+    },
+    {
+      "encoded_feature": "Neighborhood_OldTown",
+      "original_feature": "Neighborhood",
+      "coef_log_price": -0.07142,
+      "approx_pct_impact": -6.89
+    },
+    {
+      "encoded_feature": "KitchenQual_Fa",
+      "original_feature": "KitchenQual",
+      "coef_log_price": -0.06925,
+      "approx_pct_impact": -6.69
+    },
+    {
+      "encoded_feature": "Neighborhood_NoRidge",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.06827,
+      "approx_pct_impact": 7.07
+    },
+    {
+      "encoded_feature": "Neighborhood_NridgHt",
+      "original_feature": "Neighborhood",
+      "coef_log_price": 0.06399,
+      "approx_pct_impact": 6.61
+    }
+  ],
+  "by_model": {
+    "ridge": {
+      "model_key": "ridge",
+      "model_label": "Ridge Regression",
+      "method": "abs_linear_coef",
+      "grouped_importance": [
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "importance": 0.61752,
+          "importance_pct": 61.75
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "importance": 0.113053,
+          "importance_pct": 11.31
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "importance": 0.059636,
+          "importance_pct": 5.96
+        },
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "importance": 0.057982,
+          "importance_pct": 5.8
+        },
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "importance": 0.057038,
+          "importance_pct": 5.7
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "importance": 0.032739,
+          "importance_pct": 3.27
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "importance": 0.030647,
+          "importance_pct": 3.06
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "importance": 0.016067,
+          "importance_pct": 1.61
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "importance": 0.015033,
+          "importance_pct": 1.5
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "importance": 0.000286,
+          "importance_pct": 0.03
+        }
+      ],
+      "top_encoded_importance": [
+        {
+          "encoded_feature": "Neighborhood_BrDale",
+          "original_feature": "Neighborhood",
+          "importance": 0.075185,
+          "importance_pct": 7.52
+        },
+        {
+          "encoded_feature": "Neighborhood_Crawfor",
+          "original_feature": "Neighborhood",
+          "importance": 0.071277,
+          "importance_pct": 7.13
+        },
+        {
+          "encoded_feature": "OverallQual",
+          "original_feature": "OverallQual",
+          "importance": 0.057982,
+          "importance_pct": 5.8
+        },
+        {
+          "encoded_feature": "GrLivArea",
+          "original_feature": "GrLivArea",
+          "importance": 0.057038,
+          "importance_pct": 5.7
+        },
+        {
+          "encoded_feature": "Neighborhood_ClearCr",
+          "original_feature": "Neighborhood",
+          "importance": 0.048683,
+          "importance_pct": 4.87
+        },
+        {
+          "encoded_feature": "Neighborhood_MeadowV",
+          "original_feature": "Neighborhood",
+          "importance": 0.044071,
+          "importance_pct": 4.41
+        },
+        {
+          "encoded_feature": "KitchenQual_Ex",
+          "original_feature": "KitchenQual",
+          "importance": 0.043905,
+          "importance_pct": 4.39
+        },
+        {
+          "encoded_feature": "Neighborhood_Veenker",
+          "original_feature": "Neighborhood",
+          "importance": 0.042912,
+          "importance_pct": 4.29
+        },
+        {
+          "encoded_feature": "Neighborhood_Edwards",
+          "original_feature": "Neighborhood",
+          "importance": 0.040458,
+          "importance_pct": 4.05
+        },
+        {
+          "encoded_feature": "Neighborhood_StoneBr",
+          "original_feature": "Neighborhood",
+          "importance": 0.040106,
+          "importance_pct": 4.01
+        },
+        {
+          "encoded_feature": "Neighborhood_IDOTRR",
+          "original_feature": "Neighborhood",
+          "importance": 0.039081,
+          "importance_pct": 3.91
+        },
+        {
+          "encoded_feature": "Neighborhood_OldTown",
+          "original_feature": "Neighborhood",
+          "importance": 0.037049,
+          "importance_pct": 3.7
+        },
+        {
+          "encoded_feature": "KitchenQual_Fa",
+          "original_feature": "KitchenQual",
+          "importance": 0.035921,
+          "importance_pct": 3.59
+        },
+        {
+          "encoded_feature": "Neighborhood_NoRidge",
+          "original_feature": "Neighborhood",
+          "importance": 0.035415,
+          "importance_pct": 3.54
+        },
+        {
+          "encoded_feature": "Neighborhood_NridgHt",
+          "original_feature": "Neighborhood",
+          "importance": 0.033192,
+          "importance_pct": 3.32
+        },
+        {
+          "encoded_feature": "YearBuilt",
+          "original_feature": "YearBuilt",
+          "importance": 0.032739,
+          "importance_pct": 3.27
+        },
+        {
+          "encoded_feature": "GarageCars",
+          "original_feature": "GarageCars",
+          "importance": 0.030647,
+          "importance_pct": 3.06
+        },
+        {
+          "encoded_feature": "ExterQual_Fa",
+          "original_feature": "ExterQual",
+          "importance": 0.029818,
+          "importance_pct": 2.98
+        },
+        {
+          "encoded_feature": "Neighborhood_Blmngtn",
+          "original_feature": "Neighborhood",
+          "importance": 0.028056,
+          "importance_pct": 2.81
+        },
+        {
+          "encoded_feature": "KitchenQual_TA",
+          "original_feature": "KitchenQual",
+          "importance": 0.020606,
+          "importance_pct": 2.06
+        }
+      ],
+      "permutation_importance_val": [
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 23007.26,
+          "rmse_increase_std_usd": 986.58
+        },
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 22543.44,
+          "rmse_increase_std_usd": 1399.32
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 8417.99,
+          "rmse_increase_std_usd": 691.51
+        },
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 6012.34,
+          "rmse_increase_std_usd": 1071.65
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 5569.1,
+          "rmse_increase_std_usd": 613.57
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 5320.51,
+          "rmse_increase_std_usd": 632.35
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 4767.04,
+          "rmse_increase_std_usd": 273.61
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 1233.34,
+          "rmse_increase_std_usd": 278.62
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 388.43,
+          "rmse_increase_std_usd": 86.26
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 39.88,
+          "rmse_increase_std_usd": 7.71
+        }
+      ]
+    },
+    "random_forest": {
+      "model_key": "random_forest",
+      "model_label": "Random Forest Regressor",
+      "method": "tree_impurity",
+      "grouped_importance": [
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "importance": 0.583695,
+          "importance_pct": 58.37
+        },
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "importance": 0.149543,
+          "importance_pct": 14.95
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "importance": 0.083785,
+          "importance_pct": 8.38
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "importance": 0.063747,
+          "importance_pct": 6.37
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "importance": 0.047442,
+          "importance_pct": 4.74
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "importance": 0.039029,
+          "importance_pct": 3.9
+        },
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "importance": 0.018751,
+          "importance_pct": 1.88
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "importance": 0.007844,
+          "importance_pct": 0.78
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "importance": 0.003601,
+          "importance_pct": 0.36
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "importance": 0.002562,
+          "importance_pct": 0.26
+        }
+      ],
+      "top_encoded_importance": [
+        {
+          "encoded_feature": "OverallQual",
+          "original_feature": "OverallQual",
+          "importance": 0.583695,
+          "importance_pct": 58.37
+        },
+        {
+          "encoded_feature": "GrLivArea",
+          "original_feature": "GrLivArea",
+          "importance": 0.149543,
+          "importance_pct": 14.95
+        },
+        {
+          "encoded_feature": "TotalBsmtSF",
+          "original_feature": "TotalBsmtSF",
+          "importance": 0.083785,
+          "importance_pct": 8.38
+        },
+        {
+          "encoded_feature": "GarageCars",
+          "original_feature": "GarageCars",
+          "importance": 0.063747,
+          "importance_pct": 6.37
+        },
+        {
+          "encoded_feature": "YearBuilt",
+          "original_feature": "YearBuilt",
+          "importance": 0.047442,
+          "importance_pct": 4.74
+        },
+        {
+          "encoded_feature": "LotArea",
+          "original_feature": "LotArea",
+          "importance": 0.039029,
+          "importance_pct": 3.9
+        },
+        {
+          "encoded_feature": "Neighborhood_OldTown",
+          "original_feature": "Neighborhood",
+          "importance": 0.003646,
+          "importance_pct": 0.36
+        },
+        {
+          "encoded_feature": "KitchenQual_Gd",
+          "original_feature": "KitchenQual",
+          "importance": 0.003205,
+          "importance_pct": 0.32
+        },
+        {
+          "encoded_feature": "Neighborhood_Edwards",
+          "original_feature": "Neighborhood",
+          "importance": 0.003132,
+          "importance_pct": 0.31
+        },
+        {
+          "encoded_feature": "FullBath",
+          "original_feature": "FullBath",
+          "importance": 0.002562,
+          "importance_pct": 0.26
+        },
+        {
+          "encoded_feature": "KitchenQual_TA",
+          "original_feature": "KitchenQual",
+          "importance": 0.002481,
+          "importance_pct": 0.25
+        },
+        {
+          "encoded_feature": "Neighborhood_Crawfor",
+          "original_feature": "Neighborhood",
+          "importance": 0.002095,
+          "importance_pct": 0.21
+        },
+        {
+          "encoded_feature": "Neighborhood_NAmes",
+          "original_feature": "Neighborhood",
+          "importance": 0.001886,
+          "importance_pct": 0.19
+        },
+        {
+          "encoded_feature": "Neighborhood_IDOTRR",
+          "original_feature": "Neighborhood",
+          "importance": 0.001455,
+          "importance_pct": 0.15
+        },
+        {
+          "encoded_feature": "KitchenQual_Fa",
+          "original_feature": "KitchenQual",
+          "importance": 0.001252,
+          "importance_pct": 0.13
+        },
+        {
+          "encoded_feature": "ExterQual_TA",
+          "original_feature": "ExterQual",
+          "importance": 0.001215,
+          "importance_pct": 0.12
+        },
+        {
+          "encoded_feature": "ExterQual_Ex",
+          "original_feature": "ExterQual",
+          "importance": 0.001062,
+          "importance_pct": 0.11
+        },
+        {
+          "encoded_feature": "ExterQual_Gd",
+          "original_feature": "ExterQual",
+          "importance": 0.001061,
+          "importance_pct": 0.11
+        },
+        {
+          "encoded_feature": "Neighborhood_CollgCr",
+          "original_feature": "Neighborhood",
+          "importance": 0.000932,
+          "importance_pct": 0.09
+        },
+        {
+          "encoded_feature": "KitchenQual_Ex",
+          "original_feature": "KitchenQual",
+          "importance": 0.000906,
+          "importance_pct": 0.09
+        }
+      ],
+      "permutation_importance_val": [
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 41399.78,
+          "rmse_increase_std_usd": 1741.21
+        },
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 17770.21,
+          "rmse_increase_std_usd": 1016.32
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 10923.71,
+          "rmse_increase_std_usd": 620.66
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 10592.11,
+          "rmse_increase_std_usd": 675.82
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 3303.32,
+          "rmse_increase_std_usd": 311.44
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 2581.21,
+          "rmse_increase_std_usd": 357.47
+        },
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 1168.08,
+          "rmse_increase_std_usd": 232.75
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 825.68,
+          "rmse_increase_std_usd": 142.38
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 733.88,
+          "rmse_increase_std_usd": 57.48
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 210.87,
+          "rmse_increase_std_usd": 74.6
+        }
+      ]
+    },
+    "gradient_boosting": {
+      "model_key": "gradient_boosting",
+      "model_label": "Gradient Boosting Regressor",
+      "method": "tree_impurity",
+      "grouped_importance": [
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "importance": 0.493931,
+          "importance_pct": 49.39
+        },
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "importance": 0.188207,
+          "importance_pct": 18.82
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "importance": 0.086626,
+          "importance_pct": 8.66
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "importance": 0.070026,
+          "importance_pct": 7.0
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "importance": 0.060893,
+          "importance_pct": 6.09
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "importance": 0.043201,
+          "importance_pct": 4.32
+        },
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "importance": 0.026533,
+          "importance_pct": 2.65
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "importance": 0.020883,
+          "importance_pct": 2.09
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "importance": 0.00602,
+          "importance_pct": 0.6
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "importance": 0.00368,
+          "importance_pct": 0.37
+        }
+      ],
+      "top_encoded_importance": [
+        {
+          "encoded_feature": "OverallQual",
+          "original_feature": "OverallQual",
+          "importance": 0.493931,
+          "importance_pct": 49.39
+        },
+        {
+          "encoded_feature": "GrLivArea",
+          "original_feature": "GrLivArea",
+          "importance": 0.188207,
+          "importance_pct": 18.82
+        },
+        {
+          "encoded_feature": "TotalBsmtSF",
+          "original_feature": "TotalBsmtSF",
+          "importance": 0.086626,
+          "importance_pct": 8.66
+        },
+        {
+          "encoded_feature": "GarageCars",
+          "original_feature": "GarageCars",
+          "importance": 0.070026,
+          "importance_pct": 7.0
+        },
+        {
+          "encoded_feature": "YearBuilt",
+          "original_feature": "YearBuilt",
+          "importance": 0.060893,
+          "importance_pct": 6.09
+        },
+        {
+          "encoded_feature": "LotArea",
+          "original_feature": "LotArea",
+          "importance": 0.043201,
+          "importance_pct": 4.32
+        },
+        {
+          "encoded_feature": "KitchenQual_TA",
+          "original_feature": "KitchenQual",
+          "importance": 0.007201,
+          "importance_pct": 0.72
+        },
+        {
+          "encoded_feature": "KitchenQual_Ex",
+          "original_feature": "KitchenQual",
+          "importance": 0.006418,
+          "importance_pct": 0.64
+        },
+        {
+          "encoded_feature": "Neighborhood_OldTown",
+          "original_feature": "Neighborhood",
+          "importance": 0.006022,
+          "importance_pct": 0.6
+        },
+        {
+          "encoded_feature": "KitchenQual_Gd",
+          "original_feature": "KitchenQual",
+          "importance": 0.005576,
+          "importance_pct": 0.56
+        },
+        {
+          "encoded_feature": "Neighborhood_Crawfor",
+          "original_feature": "Neighborhood",
+          "importance": 0.004222,
+          "importance_pct": 0.42
+        },
+        {
+          "encoded_feature": "ExterQual_TA",
+          "original_feature": "ExterQual",
+          "importance": 0.004199,
+          "importance_pct": 0.42
+        },
+        {
+          "encoded_feature": "Neighborhood_Edwards",
+          "original_feature": "Neighborhood",
+          "importance": 0.004111,
+          "importance_pct": 0.41
+        },
+        {
+          "encoded_feature": "FullBath",
+          "original_feature": "FullBath",
+          "importance": 0.00368,
+          "importance_pct": 0.37
+        },
+        {
+          "encoded_feature": "Neighborhood_IDOTRR",
+          "original_feature": "Neighborhood",
+          "importance": 0.002896,
+          "importance_pct": 0.29
+        },
+        {
+          "encoded_feature": "KitchenQual_Fa",
+          "original_feature": "KitchenQual",
+          "importance": 0.001688,
+          "importance_pct": 0.17
+        },
+        {
+          "encoded_feature": "Neighborhood_ClearCr",
+          "original_feature": "Neighborhood",
+          "importance": 0.001529,
+          "importance_pct": 0.15
+        },
+        {
+          "encoded_feature": "Neighborhood_NAmes",
+          "original_feature": "Neighborhood",
+          "importance": 0.001194,
+          "importance_pct": 0.12
+        },
+        {
+          "encoded_feature": "ExterQual_Fa",
+          "original_feature": "ExterQual",
+          "importance": 0.001116,
+          "importance_pct": 0.11
+        },
+        {
+          "encoded_feature": "Neighborhood_BrkSide",
+          "original_feature": "Neighborhood",
+          "importance": 0.000942,
+          "importance_pct": 0.09
+        }
+      ],
+      "permutation_importance_val": [
+        {
+          "feature": "OverallQual",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 34059.44,
+          "rmse_increase_std_usd": 2355.56
+        },
+        {
+          "feature": "GrLivArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 25242.62,
+          "rmse_increase_std_usd": 1489.23
+        },
+        {
+          "feature": "TotalBsmtSF",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 13266.3,
+          "rmse_increase_std_usd": 1086.62
+        },
+        {
+          "feature": "KitchenQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 6731.03,
+          "rmse_increase_std_usd": 938.8
+        },
+        {
+          "feature": "YearBuilt",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 6700.74,
+          "rmse_increase_std_usd": 562.38
+        },
+        {
+          "feature": "GarageCars",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 6665.25,
+          "rmse_increase_std_usd": 476.55
+        },
+        {
+          "feature": "LotArea",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 4719.32,
+          "rmse_increase_std_usd": 561.15
+        },
+        {
+          "feature": "Neighborhood",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 3538.46,
+          "rmse_increase_std_usd": 798.84
+        },
+        {
+          "feature": "FullBath",
+          "feature_type": "numeric",
+          "rmse_increase_mean_usd": 992.68,
+          "rmse_increase_std_usd": 103.95
+        },
+        {
+          "feature": "ExterQual",
+          "feature_type": "categorical",
+          "rmse_increase_mean_usd": 217.97,
+          "rmse_increase_std_usd": 90.05
+        }
+      ]
+    }
+  }
+}

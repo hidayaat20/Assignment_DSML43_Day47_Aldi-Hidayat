@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-19T14:58:02.469740+00:00",
+  "data_source": "custom_csv:train.csv",
+  "total_rows_used": 1460,
+  "train_rows": 1168,
+  "val_rows": 292,
+  "eda_sample_rows": 500,
+  "sample_inference_rows": 10,
+  "production_model_name": "gradient_boosting",
+  "production_model_metrics": {
+    "rmse": 25362.059,
+    "mae": 16536.514,
+    "r2": 0.9161,
+    "rmsle": 0.1493
+  },
+  "files": {
+    "model_comparison.json": {
+      "size_bytes": 258934
+    },
+    "learning_curves.json": {
+      "size_bytes": 3695
+    },
+    "feature_importance.json": {
+      "size_bytes": 31789
+    },
+    "eda_summary.json": {
+      "size_bytes": 13698
+    },
+    "eda_sample.csv": {
+      "size_bytes": 23647
+    },
+    "sample_inference.csv": {
+      "size_bytes": 571
+    },
+    "models/ridge.joblib": {
+      "size_bytes": 2933
+    },
+    "models/random_forest.joblib": {
+      "size_bytes": 2534977
+    }
+  }
+}

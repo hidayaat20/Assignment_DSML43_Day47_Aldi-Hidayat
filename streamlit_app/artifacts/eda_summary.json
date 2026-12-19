@@ -1,0 +1,628 @@
+{
+  "data_source": "custom_csv:train.csv",
+  "raw_shape": {
+    "rows": 1460,
+    "columns": 81
+  },
+  "clean_rows": 1460,
+  "eda_sample_rows": 500,
+  "selected_features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "YearBuilt",
+    "LotArea",
+    "Neighborhood",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "numeric_features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "YearBuilt",
+    "LotArea"
+  ],
+  "categorical_features": [
+    "Neighborhood",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "target_column": "SalePrice",
+  "target_stats": {
+    "count": 1460,
+    "mean": 180921.2,
+    "std": 79442.5,
+    "min": 34900.0,
+    "p25": 129975.0,
+    "median": 163000.0,
+    "p75": 214000.0,
+    "p90": 278000.0,
+    "max": 755000.0,
+    "skew_raw": 1.8829,
+    "skew_log1p": 0.1213
+  },
+  "numeric_summary": {
+    "OverallQual": {
+      "mean": 6.1,
+      "std": 1.38,
+      "min": 1.0,
+      "p25": 5.0,
+      "median": 6.0,
+      "p75": 7.0,
+      "max": 10.0
+    },
+    "GrLivArea": {
+      "mean": 1515.46,
+      "std": 525.48,
+      "min": 334.0,
+      "p25": 1129.5,
+      "median": 1464.0,
+      "p75": 1776.75,
+      "max": 5642.0
+    },
+    "GarageCars": {
+      "mean": 1.77,
+      "std": 0.75,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 2.0,
+      "max": 4.0
+    },
+    "TotalBsmtSF": {
+      "mean": 1057.43,
+      "std": 438.71,
+      "min": 0.0,
+      "p25": 795.75,
+      "median": 991.5,
+      "p75": 1298.25,
+      "max": 6110.0
+    },
+    "FullBath": {
+      "mean": 1.57,
+      "std": 0.55,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 2.0,
+      "max": 3.0
+    },
+    "YearBuilt": {
+      "mean": 1971.27,
+      "std": 30.2,
+      "min": 1872.0,
+      "p25": 1954.0,
+      "median": 1973.0,
+      "p75": 2000.0,
+      "max": 2010.0
+    },
+    "LotArea": {
+      "mean": 10516.83,
+      "std": 9981.26,
+      "min": 1300.0,
+      "p25": 7553.5,
+      "median": 9478.5,
+      "p75": 11601.5,
+      "max": 215245.0
+    }
+  },
+  "correlation_with_target": {
+    "OverallQual": 0.791,
+    "GrLivArea": 0.7086,
+    "GarageCars": 0.6404,
+    "TotalBsmtSF": 0.6136,
+    "FullBath": 0.5607,
+    "YearBuilt": 0.5229,
+    "LotArea": 0.2638
+  },
+  "correlation_matrix": {
+    "columns": [
+      "OverallQual",
+      "GrLivArea",
+      "GarageCars",
+      "TotalBsmtSF",
+      "FullBath",
+      "YearBuilt",
+      "LotArea",
+      "SalePrice"
+    ],
+    "values": [
+      [
+        1.0,
+        0.593,
+        0.6007,
+        0.5378,
+        0.5506,
+        0.5723,
+        0.1058,
+        0.791
+      ],
+      [
+        0.593,
+        1.0,
+        0.4672,
+        0.4549,
+        0.63,
+        0.199,
+        0.2631,
+        0.7086
+      ],
+      [
+        0.6007,
+        0.4672,
+        1.0,
+        0.4346,
+        0.4697,
+        0.5379,
+        0.1549,
+        0.6404
+      ],
+      [
+        0.5378,
+        0.4549,
+        0.4346,
+        1.0,
+        0.3237,
+        0.3915,
+        0.2608,
+        0.6136
+      ],
+      [
+        0.5506,
+        0.63,
+        0.4697,
+        0.3237,
+        1.0,
+        0.4683,
+        0.126,
+        0.5607
+      ],
+      [
+        0.5723,
+        0.199,
+        0.5379,
+        0.3915,
+        0.4683,
+        1.0,
+        0.0142,
+        0.5229
+      ],
+      [
+        0.1058,
+        0.2631,
+        0.1549,
+        0.2608,
+        0.126,
+        0.0142,
+        1.0,
+        0.2638
+      ],
+      [
+        0.791,
+        0.7086,
+        0.6404,
+        0.6136,
+        0.5607,
+        0.5229,
+        0.2638,
+        1.0
+      ]
+    ]
+  },
+  "categorical_price_summary": {
+    "Neighborhood": [
+      {
+        "category": "NridgHt",
+        "count": 77,
+        "median_price": 315000.0,
+        "mean_price": 316270.62,
+        "min_price": 154000.0,
+        "max_price": 611657.0
+      },
+      {
+        "category": "NoRidge",
+        "count": 41,
+        "median_price": 301500.0,
+        "mean_price": 335295.32,
+        "min_price": 190000.0,
+        "max_price": 755000.0
+      },
+      {
+        "category": "StoneBr",
+        "count": 25,
+        "median_price": 278000.0,
+        "mean_price": 310499.0,
+        "min_price": 170000.0,
+        "max_price": 556581.0
+      },
+      {
+        "category": "Timber",
+        "count": 38,
+        "median_price": 228475.0,
+        "mean_price": 242247.45,
+        "min_price": 137500.0,
+        "max_price": 378500.0
+      },
+      {
+        "category": "Somerst",
+        "count": 86,
+        "median_price": 225500.0,
+        "mean_price": 225379.84,
+        "min_price": 144152.0,
+        "max_price": 423000.0
+      },
+      {
+        "category": "Veenker",
+        "count": 11,
+        "median_price": 218000.0,
+        "mean_price": 238772.73,
+        "min_price": 162500.0,
+        "max_price": 385000.0
+      },
+      {
+        "category": "Crawfor",
+        "count": 51,
+        "median_price": 200624.0,
+        "mean_price": 210624.73,
+        "min_price": 90350.0,
+        "max_price": 392500.0
+      },
+      {
+        "category": "ClearCr",
+        "count": 28,
+        "median_price": 200250.0,
+        "mean_price": 212565.43,
+        "min_price": 130000.0,
+        "max_price": 328000.0
+      },
+      {
+        "category": "CollgCr",
+        "count": 150,
+        "median_price": 197200.0,
+        "mean_price": 197965.77,
+        "min_price": 110000.0,
+        "max_price": 424870.0
+      },
+      {
+        "category": "Blmngtn",
+        "count": 17,
+        "median_price": 191000.0,
+        "mean_price": 194870.88,
+        "min_price": 159895.0,
+        "max_price": 264561.0
+      },
+      {
+        "category": "NWAmes",
+        "count": 73,
+        "median_price": 182900.0,
+        "mean_price": 189050.07,
+        "min_price": 82500.0,
+        "max_price": 299800.0
+      },
+      {
+        "category": "Gilbert",
+        "count": 79,
+        "median_price": 181000.0,
+        "mean_price": 192854.51,
+        "min_price": 141000.0,
+        "max_price": 377500.0
+      },
+      {
+        "category": "SawyerW",
+        "count": 59,
+        "median_price": 179900.0,
+        "mean_price": 186555.8,
+        "min_price": 76000.0,
+        "max_price": 320000.0
+      },
+      {
+        "category": "Mitchel",
+        "count": 49,
+        "median_price": 153500.0,
+        "mean_price": 156270.12,
+        "min_price": 84500.0,
+        "max_price": 271000.0
+      },
+      {
+        "category": "NPkVill",
+        "count": 9,
+        "median_price": 146000.0,
+        "mean_price": 142694.44,
+        "min_price": 127500.0,
+        "max_price": 155000.0
+      },
+      {
+        "category": "NAmes",
+        "count": 225,
+        "median_price": 140000.0,
+        "mean_price": 145847.08,
+        "min_price": 87500.0,
+        "max_price": 345000.0
+      },
+      {
+        "category": "SWISU",
+        "count": 25,
+        "median_price": 139500.0,
+        "mean_price": 142591.36,
+        "min_price": 60000.0,
+        "max_price": 200000.0
+      },
+      {
+        "category": "Blueste",
+        "count": 2,
+        "median_price": 137500.0,
+        "mean_price": 137500.0,
+        "min_price": 124000.0,
+        "max_price": 151000.0
+      },
+      {
+        "category": "Sawyer",
+        "count": 74,
+        "median_price": 135000.0,
+        "mean_price": 136793.14,
+        "min_price": 62383.0,
+        "max_price": 190000.0
+      },
+      {
+        "category": "BrkSide",
+        "count": 58,
+        "median_price": 124300.0,
+        "mean_price": 124834.05,
+        "min_price": 39300.0,
+        "max_price": 223500.0
+      },
+      {
+        "category": "Edwards",
+        "count": 100,
+        "median_price": 121750.0,
+        "mean_price": 128219.7,
+        "min_price": 58500.0,
+        "max_price": 320000.0
+      },
+      {
+        "category": "OldTown",
+        "count": 113,
+        "median_price": 119000.0,
+        "mean_price": 128225.3,
+        "min_price": 37900.0,
+        "max_price": 475000.0
+      },
+      {
+        "category": "BrDale",
+        "count": 16,
+        "median_price": 106000.0,
+        "mean_price": 104493.75,
+        "min_price": 83000.0,
+        "max_price": 125000.0
+      },
+      {
+        "category": "IDOTRR",
+        "count": 37,
+        "median_price": 103000.0,
+        "mean_price": 100123.78,
+        "min_price": 34900.0,
+        "max_price": 169500.0
+      },
+      {
+        "category": "MeadowV",
+        "count": 17,
+        "median_price": 88000.0,
+        "mean_price": 98576.47,
+        "min_price": 75000.0,
+        "max_price": 151400.0
+      }
+    ],
+    "KitchenQual": [
+      {
+        "category": "Ex",
+        "count": 100,
+        "median_price": 316750.0,
+        "mean_price": 328554.67,
+        "min_price": 86000.0,
+        "max_price": 755000.0
+      },
+      {
+        "category": "Gd",
+        "count": 586,
+        "median_price": 201400.0,
+        "mean_price": 212116.02,
+        "min_price": 79000.0,
+        "max_price": 625000.0
+      },
+      {
+        "category": "TA",
+        "count": 735,
+        "median_price": 137000.0,
+        "mean_price": 139962.51,
+        "min_price": 34900.0,
+        "max_price": 375000.0
+      },
+      {
+        "category": "Fa",
+        "count": 39,
+        "median_price": 115000.0,
+        "mean_price": 105565.21,
+        "min_price": 39300.0,
+        "max_price": 200000.0
+      }
+    ],
+    "ExterQual": [
+      {
+        "category": "Ex",
+        "count": 52,
+        "median_price": 364606.5,
+        "mean_price": 367360.96,
+        "min_price": 160000.0,
+        "max_price": 755000.0
+      },
+      {
+        "category": "Gd",
+        "count": 488,
+        "median_price": 220000.0,
+        "mean_price": 231633.51,
+        "min_price": 52000.0,
+        "max_price": 745000.0
+      },
+      {
+        "category": "TA",
+        "count": 906,
+        "median_price": 139450.0,
+        "mean_price": 144341.31,
+        "min_price": 34900.0,
+        "max_price": 381000.0
+      },
+      {
+        "category": "Fa",
+        "count": 14,
+        "median_price": 82250.0,
+        "mean_price": 87985.21,
+        "min_price": 39300.0,
+        "max_price": 200000.0
+      }
+    ]
+  },
+  "overall_qual_summary": [
+    {
+      "overall_qual": 1,
+      "count": 2,
+      "median_price": 50150.0,
+      "mean_price": 50150.0
+    },
+    {
+      "overall_qual": 2,
+      "count": 3,
+      "median_price": 60000.0,
+      "mean_price": 51770.33
+    },
+    {
+      "overall_qual": 3,
+      "count": 20,
+      "median_price": 86250.0,
+      "mean_price": 87473.75
+    },
+    {
+      "overall_qual": 4,
+      "count": 116,
+      "median_price": 108000.0,
+      "mean_price": 108420.66
+    },
+    {
+      "overall_qual": 5,
+      "count": 397,
+      "median_price": 133000.0,
+      "mean_price": 133523.35
+    },
+    {
+      "overall_qual": 6,
+      "count": 374,
+      "median_price": 160000.0,
+      "mean_price": 161603.03
+    },
+    {
+      "overall_qual": 7,
+      "count": 319,
+      "median_price": 200141.0,
+      "mean_price": 207716.42
+    },
+    {
+      "overall_qual": 8,
+      "count": 168,
+      "median_price": 269750.0,
+      "mean_price": 274735.54
+    },
+    {
+      "overall_qual": 9,
+      "count": 43,
+      "median_price": 345000.0,
+      "mean_price": 367513.02
+    },
+    {
+      "overall_qual": 10,
+      "count": 18,
+      "median_price": 432390.0,
+      "mean_price": 438588.39
+    }
+  ],
+  "missing_values_audit": {
+    "total_raw_columns_with_missing": 19,
+    "top_raw_missing": [
+      {
+        "column": "PoolQC",
+        "missing_count": 1453,
+        "missing_pct": 99.52
+      },
+      {
+        "column": "MiscFeature",
+        "missing_count": 1406,
+        "missing_pct": 96.3
+      },
+      {
+        "column": "Alley",
+        "missing_count": 1369,
+        "missing_pct": 93.77
+      },
+      {
+        "column": "Fence",
+        "missing_count": 1179,
+        "missing_pct": 80.75
+      },
+      {
+        "column": "MasVnrType",
+        "missing_count": 872,
+        "missing_pct": 59.73
+      },
+      {
+        "column": "FireplaceQu",
+        "missing_count": 690,
+        "missing_pct": 47.26
+      },
+      {
+        "column": "LotFrontage",
+        "missing_count": 259,
+        "missing_pct": 17.74
+      },
+      {
+        "column": "GarageType",
+        "missing_count": 81,
+        "missing_pct": 5.55
+      },
+      {
+        "column": "GarageYrBlt",
+        "missing_count": 81,
+        "missing_pct": 5.55
+      },
+      {
+        "column": "GarageFinish",
+        "missing_count": 81,
+        "missing_pct": 5.55
+      },
+      {
+        "column": "GarageQual",
+        "missing_count": 81,
+        "missing_pct": 5.55
+      },
+      {
+        "column": "GarageCond",
+        "missing_count": 81,
+        "missing_pct": 5.55
+      }
+    ],
+    "selected_features_missing": {
+      "OverallQual": 0,
+      "GrLivArea": 0,
+      "GarageCars": 0,
+      "TotalBsmtSF": 0,
+      "FullBath": 0,
+      "YearBuilt": 0,
+      "LotArea": 0,
+      "Neighborhood": 0,
+      "KitchenQual": 0,
+      "ExterQual": 0
+    }
+  }
+}
